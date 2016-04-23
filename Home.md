@@ -1,5 +1,12 @@
 The original <a href='https://code.google.com/archive/p/prs-plus/'>prs-plus project page</a> on code.google.com is in archive mode.
 
+prs-plus is also mirrored on github by:
+https://github.com/spvkgn/prs-plus
+https://github.com/ARR8/prs-plus-505extras
+https://github.com/retrography/prs-plus.v2-0
+https://github.com/kurnevsky/prs-plus
+
+
 Here you can find the wiki help, files and sources.
 There might be some broken/outdated links and infos.
 
