@@ -14,12 +14,13 @@ If your PRS 300/505 stops loading at the "Reader Startup" page, or cycles thru r
 Needed Firmware-Updater
 PRS 505
 
-Updater: http://code.google.com/p/prs-plus/downloads/detail?name=Uninstaller_505.exe&can=2&q=
+Updater: prs-plus/downloads/Uninstaller_505.exe
 PRS 300
 
 Updater: http://projects.mobileread.com/reader/users/porkupan/PRS300/Hack%20300%20Update.zip
 
-Original Firmware: http://code.google.com/p/prs-plus/downloads/detail?name=Uninstaller_300.zip&can=2&q=
+Original Firmware: Uninstaller_300.zip
+
 PRS 600 / x50
 
 There is no simple way to unbrick.
