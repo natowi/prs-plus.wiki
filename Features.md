@@ -1,321 +1,264 @@
-WhatsNewIn2_1_x.wiki
-Whats new / has changed from 2.0.x
-
-First of all, PRS+ custom dictionary support is on its way, but still not integrated into the current nightly versions!
-Author List
-
-This addon allows you to browse your books by author. It is a basic implementation of the 'Books by Author' functionality already available on non-touch models.
-
-| Minimum Books per Author | Only list authors with at least this number of books. | |:-----------------------------|:------------------------------------------------------|
-Book Management
-
-Pre-x50 models support only a few of the options listed below.
-Customize Home Menu Booklist
-Show Home Menu Arrows
-
-With this enabled, four arrows will appear in the Home Menu, allowing you to control the booklist.
-Page Buttons in Home Menu
-
-This option allows you to change the behaviour of the page buttons when in the Home Menu. By default, they behave as follows: | Previous |Previous Books| |:-------------|:-------------| | Next | Next Books | | Holding Previous | Cycle Backward (previous booklist)| | Holding Next | Cycle Forward (next booklist)|
-
-Note that if actions are assigned to the same buttons in "Key Bindings", those will take precedence.
-Collections
-Add Read Books Collection
-
-Adds a collection showing all opened/read books (the inverse of the 'Unread Books' collection).
-Sub-Collections
-
-Allows you to create unlimited extra levels of collections by putting separators in the name.
-Here are a few examples based on the default separator (|):
-Name Will become Genres|Fantasy Genres -> Fantasy Genres|Fantasy|Series|Harry Potter Genres -> Fantasy -> Series -> Harry Potter
-
-It is recommended to use Calibre to automatically create such collection names from available tags/series/etc (for example, like http://www.mobileread.com/forums/showpost.php?p=1977464&postcount=3425'>this).
-Sub-Collections Separator
-
-This setting determines which character is used to split sub-collections. The default is the pipe character (|).
-The other options are: period (.) comma (,) colon (:) semi-colon (;) forward slash (/) tilde (~).
-
-Show Reading Progress
-Show for Thumbnails
-
-This option now also allows you to show progress only in the Home Menu.
-
-Hide Saved Notepads
-
-Hides text files created by the 'Save Notepad Data' addon from the home menu & regular booklists.
-Book Flags
-
-Allows you to change the looks and behaviour of the 'New' flag.
-Automatic 'New' Flag Default behaviour. Manual 'New' Flag Keep the 'New' flag, but don't remove it automatically. Manual Checkmark Don't show the 'New' flag. Mark read books with a checkmark instead.
-
-If set to either of the manual options, an entry is added to the book option menu to allow you to toggle the flag.
-Mark All Books
-
-Use this entry to mark all your books read or unread in one go.
-Clear Page History on Shutdown
-
-If enabled, all page history in all books is wiped on shutdown, to decrease the size of the cache file and improve loading times.
-Note that 'current position' information is not removed.
-Content Search
-
-This allows the user to search through the text of all books in a list / collection / folder. Access is via the regular search function: when starting a new search, the user is asked whether to do a content search or a regular (title) search.
-Note: the content search is a relatively slow and cpu-intensive process. We recommend to use it sparingly.
-Page Option Items
-
-This list of settings allows you to hide items from the book option menu. This is mostly useful to prevent the menu from getting longer than 10 items due to new options ('Add to Collection', 'Mark as Read/Unread').
-Book Viewer
-
-Most options are only for 600/x50 models, except where 300/505 support is explicit stated!
-
-Touch-related options have been moved to Touch Settings.
-Automatic Page Turner
-
-Note that this feature was (by mistake) not included for 600 models. (where it would also consume much power as with 300/505 models)
-
-This option allows you to set the time between page turns. The page turner itself is toggled using an action.
-Note: on 300/505 (and on 600, once we add it), the automatic page turner might lead to high battery drain.
-Custom View Settings
-Activate Custom Settings
-
-Not restricted to the 'Restore' button anymore: you can now choose to overrule any of the default presets (Original, Saturated, Details, Brighter, Darker).
-No Flash when Closing Overlays
-
-Enabling this prevents full screen refreshes when closing overlays (option menus, dictionary popup, etc).
-Show Parent Items in ToC
-
-For multi-level ToC's, this adds parent items as bookmarks to their own submenu. For instance, say your ToC has an entry 'Part I', which contains other bookmarks (say 'Chapter 1' and 'Chapter 2'). Normally, selecting 'Part I' just shows you the sub-items, but you cannot go to 'Part I' itself. So now, the 'Part I' sub-menu will get an extra entry, which points to the start of 'Part I'.
-User EPUB Style (CSS File)
-
-This item is now available from the Option menu while reading a book.
-MarginCut (for 300/505)
-
-Implements a basic Margin-Cut-Functionality for 300/505.
-Especially for PDF's (but is working with EPUB und LRF too) with zoom-setting "S". Margin-Cut rectangle can only be set in portrait-mode, but will also work in landscape if rotated afterwards.
-There is a key-bindable action, but can also be accessed with the size-popup-menu.
-New PopUpMenu for 300/505 when Size-Button is pressed
-
-PopUpMenu with direct access to all three (3) base-font-sizes, rotate and margin-cut.
-For EPUBs there are additional options to choose from 7 extra-fontsizes, control linespacing, indent and margin.
-Extended SizeOverlay for x50
-
-SizeOverlay (the dialog shown when you press the Size-/Magnifier-button) provides extra buttons to control fine-fontsize-tuning, lineheight and text-align. Use the middle-button to access more CSS-Options. Working only with epubs by modifying style.css.
-At first use of the extended options in the font dialoge, book font will revert to default. Just select your custom font again.
-
-User Values for CSS Tweaking (see above)
-
-User values for CSS can be put in the file userCSSValues.js in /database/system/PRSPlus/
-(After installation there should be two (2) templates ending 300_505 / x50, delete the ending and alter the content in the square-brackets [] to your liking. (Notice that the values for Lineheight in the x_50 dialoge will not change)
-
-Edit extern.css in /database/system/PRSPlus/epub/ to choose which selectors are affected by CSS-tweaking.
-
-PageStyle will be retained
-
-With unaltered reader PageStyle (like margin-remove or multi-columns) will be reset once you change back to the home-screen.
-With this alteration, PageStyle will be retained for the current book.
-It will be reset to "original" if you open another book.
-Browse Folders
-
-Browse Folders can now handle archives (including comic archives) and audio files.
-
-Remark: Development still in progress. There is a problem with the character-encoding (CP-850) in archive processing. Thus archived filenames involving Unicode characters (like German umlauts) may fail.
-
-Archives
-
-Archives have an icon that looks like a folder being squeezed in a vice. If you click on an archive you will see the contents of the archive.
-
-Then if you click on a BOOK in an archive you will be given the choice to "Copy", "Copy and Open" or "Preview" the book. (Note that there is no Preview option on the 505/300 models.) If you choose to Copy (or Copy and Open) the file will be copied to the internal memory. If you choose "Preview" the book will be extracted to a temporary directory and will then open. Once you stop looking at the book it will be deleted (and your previous current book will be restored.)
-
-If you click on an IMAGE in an archive the image will appear. To get back to the file list you need to press OPTIONS and select "Return to List". (PREVIOUS, NEXT and SIZE will work if there are other images in the current folder. This is essentially the same thing as Comics.)
-
-Comics
-
-If, on the other hand, the archive is a CBR, CBZ or CB7 file (let's just call it a COMIC), the icon will be a speech bubble. If you click on a COMIC, you will see the contents of the archive (which may itself be a folder, so click on that). You should (eventually) see a list of images. Click on the first image to start reading the COMIC.
-
-Note that reading a COMIC does not interfere with your current book. It also means that when you browse away from the COMIC your place will not be remembered.
-
-You can use the PREVIOUS and NEXT buttons to move through the COMIC. You can also press the SIZE button to open the zoom function. If you press NEXT while using the zoom function you will stay in the zoom function and the next image will be automatically repositioned to the top left corner.
-
-Audio
-
-Audio (MP3 and AAC) files will now appear in Browse Folders (but not in archives). Click on the audio file to start the music player. Pressing PREVIOUS and NEXT will move through the music files that are located in the current folder. (Note that if there are items of a different sort, like a book or an image, then these will open, thereby closing the music player.)
-
-You can use the shuffle option. However, using shuffle is incompatible with the ".." item (which if randomly selected as "the next track" will send you to the parent folder thereby closing the music player). So if you want to use shuffle make sure you disable the ".." setting in the Browse Folder's settings page.
-
-You can also continue reading if you wish, just as you can with the built-in Audio library, but only the songs in the current folder will be played.
-
-Configuration file to hide specific folders from scanning
-
-All folders noted in /database/system/PRSPlus/dontscan.cfg
-are excluded from scanning. All books and pictures in those folders will not show up in any media-node.
-Content can by access via BrowseFolders
-Initially all folders starting with "Beta" and "ScreenShots" are hidden from the media-nodes.
-Dictionary Options (x50)
-
-In addition to the options below, the dictionary popup now shows left/right arrows. These allow you to view the previous/next entry in the dictionary.
-No Dictionary with DoubleTap Don't activate the dictionary when double-tapping words. Popup Position Move the dictionary popup to the top, or 'avoid overlapping selection' (popup shows at the top if selected text is at the bottom, and vice versa). Close Popup by Page Tap Tap the page to close the popup. Popup Lines Change the number of lines in the popup. Keep Selection after Dictionary When going from popup to full-screen dictionary, retain text selection afterwards, so you can see where you left off. Maximum Word Log Items Maximum number of items to store in Word Logs (both books and dictionaries) Clear Word Logs on Shutdown Wipe all Word Logs, to decrease the size of the cache file and improve loading times. Remember Book Dictionary On opening a book, change the dictionary to the one last used for that book.
-Key Bindings
-
-Actions can now also be assigned to the Page buttons.
-Menu Customizer (600/x50)
-
-Standard apps can now be added to the Home page:
-
-    Music Player (to show the currently playing song if there is one; if it is not playing it will automatically start; if there is no current song, then the Music Library will open instead)
-    Music Library
-    Text Memos
-    Handwritings
-    Dictionary
-
-Music Player
-Volume Increment
-
-Allows you to choose the size of the steps with which the volume is increased/decreased.
-Standby/Shutdown
-
-In addition to showing images in standby, it is now also possible to show images when the device is turned off.
-Standby/Shutdown Image
-Image Type System Standby Function, White Screen, Black Screen, Current Book Cover, Current Screen, Calendar and Events.
-
-If set to 'Calendar and Events', when the reader goes into Standby (or Shutdown) a calendar displaying the current month (including event icons) is displayed, as well as a list of events. If there are any events on the current day, these will be at the top of the event box underneath the "Today's Events" heading. If there are up-coming events in the rest of the current month and in the next month, these will be displayed underneath the "Up-coming Events" heading. (Note that there is a size limit to this box, so only up to six or seven events will be displayed.) Display Icon Shows an icon in the corner, by which you can tell if the device is in standby or shut down. Display Custom Text Show custom text in the bottom. To change the text, edit /database/system/PRSPlus/customtext.cfg. Display Events Overlay If there are events (either today's or up-coming) then an overlay event box will be displayed on top of whatever the standby (or shutdown) image is. So using this option, you can, for example, display the current book cover and also see your events at the same time.
-Image Scaling
-
-Allows you to either stretch book covers to fit the screen, or maximize size while keeping aspect ratio.
-USB Transfer Mode Dialog
-
-Allows you to either keep reading while charging via USB, or enter data transfer mode.
-Auto Standby Time
-
-Allows you to change the time before the reader goes into standby when idle.
-Auto Shutdown Time
-
-Allows you to change the time before the reader shuts down when in standby.
-Save Notepad Data (600/x50)
-
-This addon allows you to extract text from Notepads created using the reader's Text Memo and Handwriting applications.
-
-Save Text Memo as TXT File If this option is on, whenever you create (or edit) a Text Memo a TXT file will be created containing the contents of the Text Memo. It will be saved in the location indicated by the last option. (Note that if you edit an existing Text Memo, the associated TXT file will be overwritten.) In addition, if you make notes attached to bookmarks, these notes will be saved into a single TXT file associated with that particular book. In this case, changes to existing notes will appear in the TXT file as separate notes. Note that notes attached to bookmarks (and the content of highlights) will be listed in the order they were added, not according to the book's page numbers. Override Text Memo with TXT File If this option is on, any changes made to the TXT file associated with a particular Text Memo (made while your reader was connected to your computer) will be loaded when the Text Memo is loaded. Note, though, that the Text Memo on the reader will not be updated unless you save the Text Memo after making a change using the reader's Text Memo edit function. Save Handwriting as SVG File If this option is on, whenever you create (or edit) a Handwriting an SVG file will be created. It will be saved in the location indicated by the last option. This SVG file can then be loaded into an SVG-compatible program (such as Inkscape). (Note that if you edit an existing Handwriting, the associated SVG file will be overwritten.) In addition, if you make scribbles attached to bookmarks, these scribbles will be saved as separate SVG files. Save Handwriting as JPG File If this option is on, whenever you create (or edit) a Handwriting JPG file will be created. It will be saved in the location indicated by the last option. (Note that if you edit an existing Handwriting, the associated JPG file will be overwritten.) In addition, if you make scribbles attached to bookmarks, these scribbles will be saved as separate JPG files. Save Contents of Highlights If this option is on, whenever you highlight any text in a book the content of the highlight will be saved into the single TXT file associated with that particular book. Note that the content of highlights (and notes attached to bookmarks) will be listed in the order they were added, not according to the book's page numbers. Show Save Progress If this option is on, a message will appear on the reader screen indicating that the Notepad data is being saved. Note that error messages will be displayed even if this option is off. Save to This option allows you to choose where the Notepad data will be saved to. The choices are "Memory Stick", "SD card" and "Internal Memory". Then, in the location you choose, the Notepad data will be saved into a directory entitled "Notepads".
-Status Bar
-Page Index
-Index Style in Books
-
-New option: '5 / 100 (pages to next chapter)'.
-Touch Settings
-Tap Options
-Custom Page Tap Actions This option lets you assign any actions (not only pageturns) to single taps into specific areas of the page. Other than in version 2.0.x, the screen is divided into four areas. Disable Bookmark Tapping Disable (de)bookmarking by tapping the top right corner of the page. Extend Link Tap Areas Makes it easier to hit links (e.g. footnotes). Especially useful if Custom Page Tap Actions are enabled. DoubleTap Speed Set the maximum time between two taps. Increase to make double tapping easier, decrease to improve response time. Switch Page Tap/DoubleTap Page tap behaves as a doubletap, and vice versa.
-Swipe Options
-Custom Swipe Actions Assign any actions to four swipe directions (left, right, up, down). Disable All Swipes Disables all swipe functionality.
-Zoom Options
-ZoomLock: Panning Enable panning (dragging the page) while in ZoomLock. ZoomLock: Single Tap Action Zoom out or zoom in when tapping the page. ZoomLock: Double Tap Action Zoom out or zoom in when double tapping the page. Move to Top on Next Page In ZoomLock, move to the top of the page after a page turn. Disable Predictive Text
-
-The keyboard will no longer show words it thinks you're typing.
-Developer Tools
-CLI App
-
-The CLI (command-line interface) app allows the user to enter bash commands directly on the reader. It should work like a proper linux terminal. You can change the current directory using the 'cd' command (and the current directory is indicated in the prompt). Note that you should probably only use commands that will terminate.
-
-If you want to output the content of a file, use 'more':
-
-more /Data/runonce.sh
-
-The "^" button immediately below the "OK" button will cycle through previous commands.
-
-This app is NOT included in the reader interface by default. If you want to use this app, you will need to uncomment the following lines in the config file for your particular reader model:
-
-600/x50:
-
-{ name: "Cli", parent: "more" },
-
-505/300:
-
-{ name: "Cli", parent: "gamesAndUtils" },
-
-Then build a custom installer.
-
-
-Available Actions
-Utilities
-Action Launcher Allows you to execute an action of your choice. Delete Current Item Toggle Swiping Toggle Touchscreen Enables/disables the touch screen. Note: can only be used when bound to a key. Switch Page Tap/DoubleTap
-Book
-Go to Previous Book Go to the book opened before the current one. Reformat Current Book Reformat current lrf/txt book (useful if PRS+ text scale setting has been changed). User EPUB Style (CSS File) Change CSS file for current book (no reload necessary). Next Chapter Jump to next chapter. Previous Chapter Jump to previous chapter. Toggle True Landscape Mode Enables 'true' landscape mode, which reflows the text instead of Sony's silly default behaviour. Toggle Automatic Page Turner Activate ZoomLock
-Other
-No Action Goto various nodes Games, Pictures, Periodicals, Collections, Text Memos, Handwritings... and More! Delete Current Item should work for book, audio and picture Pause/Play Audio if there is a current song Booklist: Cycle Forward Home Menu booklist: next booklist Booklist: Cycle Backward Home Menu booklist: previous booklist Booklist: Next Books Home Menu booklist: next books Booklist: Previous Books Home Menu booklist: previous books Booklist: Select Collection Home Menu booklist: jump to 'Select Collection'
-Games
-Chess
-
-The AI has been greatly improved. It now uses Toga II v1.3.1 (see http://www.superchessengine.com/toga_ii.htm'>http://www.superchessengine.com/toga_ii.htm).
-
-The three levels are defined by the maximum time the AI can take to decide on a move:
-
-    Fast - 2 seconds
-    Medium - 10 seconds
-    Slow - 30 seconds
-
-The AI also uses a "book" to speed up moves in the early stages of a game. This file is named 'performance.bin' and can be found in the GamesSave folder for Chess:
-database/system/PRSPlus/GamesSave/Chess/ in the Internal Memory.
-The one that comes with PRS+ was downloaded from http://wbec-ridderkerk.nl/html/download.htm'>http://wbec-ridderkerk.nl/html/download.htm.
-You can use your own file, but remember that it will be over-written every time that you update PRS+.
-
-You can now play as black if you wish. Just click the "New Game" button twice (it changes to say "As Black" after the first click; the button says "As Black" when you start Chess so you only need to click it once). The black pieces will now be at the bottom of the screen (and white will make its first move if you are in auto mode).
-
-Interactive Fiction
-
-Interactive Fiction is essentially a "front-end" for Frotz (http://frotz.sourceforge.net/'>http://frotz.sourceforge.net/) and Nitfol (http://www.ifarchive.org/indexes/if-archiveXinfocomXinterpretersXnitfol.html'>http://www.ifarchive.org/indexes/if-archiveXinfocomXinterpretersXnitfol.html). Unfortunately, due to space issues, only Frotz is available on the 505/300 models. Both Frotz and Nitfol are available on the 600/x50 models.
-
-Game files (either .dat or .z5 files; 600/x50 users can also use .z8 and .zblorb files) need to be copied into a specific folder on the reader:
-database/system/PRSPlus/GamesSave/Frotz/ in the Internal Memory.
-
-However, 600/x50 models will be able to play a game straight away. The PRS+ installer now comes with "Mortlake Manor", a fairly simple adventure game which should provide people with a gentle introduction to Interactive Fiction: you can't die, you cannot get into a non-winnable situation, and the puzzles are not too hard. (You may find it helps to draw a map as you go, though...)
-
-The following classic Infocom games have been tried and run. (At least, they start. They may not work correctly throughout the entire game.) Many of these only work with customised settings, so make sure the filename is the same as the game name listed below (or given in brackets if the filename differs from the game name):
-
-    A Mind Forever Voyaging (amfv)
-    Ballyhoo
-    Bureaucracy (bureau) - see note below
-    Enchanter
-    Hitchhiker's Guide To The Galaxy (hhgg)
-    Infidel
-    Leather Goddesses of Phobos (phobos)
-    The Lurking Horror (lurking)
-    Moonmist
-    Planetfall
-    Plunderer
-    Sorcerer
-    Spellbreaker
-    Stationfall
-    Suspect
-    Suspended
-    Trinity
-    Wishbringer
-    Witness
-    Zork1 - see note below
-    Zork2
-    Zork3
-
-SPECIAL NOTE REGARDING BUREAUCRACY:
-You will need to create an initial gamesave before you can play the game on your reader. For example, start the game using WinFrotz (http://www.ifarchive.org/if-archive/infocom/interpreters/frotz/WindowsFrotzInstaller.exe'>http://www.ifarchive.org/if-archive/infocom/interpreters/frotz/WindowsFrotzInstaller.exe), and fill in the license form. When this is completed, the first room description appears. Save the game now, calling the save file 'userinput.sav'. Then copy this file to your reader into database/system/PRSPlus/GamesSave/Frotz/bureau/ in the Internal Memory.
-
-SPECIAL NOTE REGARDING ZORK1:
-There was a problem saving and restoring a game in the 'loud' room (Frotz would crash). So, as a work-around, as soon as the player gets close to the 'loud' room, "echo" is added to the input stream automatically, thereby dealing with the 'loudness' problem and allowing the game to continue. Once the 'loud' room has been dealt with, "echo" is not added to the input stream any more. (Note that this workaround will affect the number of moves slightly.)
-
-SPECIAL NOTE FOR 600/X50 USERS:
-More recent Interactive Fiction files now work on 600/x50 using Nitfol. However, a particular game may require customised input/output to run correctly. If you would like to play a particular game and it doesn't start or behave properly, please let us know.
-
-The following games have been tested successfully:
-
-    9:05 (905.z5)
-    Adventure, also known as Colossal Cave (advent.z5)
-    All Things Devours (devours.z5)
-    Anchorhead (anchor.z8)
-    Bronze (bronze.zblorb)
-    Curses! (curses.z5)
-    Lost Pig (lostpig.z8)
-    Party Foul (partyfoul.zblorb)
-    Savoir-Faire (savoir-faire.zblorb)
-    Slouching Towards Bedlam (slouch.z5)
-    Spider and Web (tangle.z5)
-
-Get games from
-http://www.batmantis.com/zorks/'>http://www.batmantis.com/zorks/
-http://ifdb.tads.org/'>http://ifdb.tads.org/
-http://wurb.com/if/'>http://wurb.com/if/
-http://ifiction.free.fr/index.php?id=jeux'>http://ifiction.free.fr/index.php?id=jeux (IF in French)
+### 2.0.18 ###
+  * ALL: Added scaling option to Standby Image
+  * x50: Updated translations
+
+### 2.0.17 release candidate 3 (2011.12.12) ###
+  * x50: Fixed [Issue #244](https://code.google.com/p/prs-plus/issues/detail?id=#244) "books deleted using PC do not dissapear if scanning is "disabled (load cache)""
+  * ALL: Fixed missing translation
+  * 600: Fixed [Issue #237](https://code.google.com/p/prs-plus/issues/detail?id=#237) Menu Customization is buggy
+  * ALL: Fixed [Issue #234](https://code.google.com/p/prs-plus/issues/detail?id=#234) "Mah Jong reports "no more moves" when moves are still available"
+
+
+### 2.0.16 release candidate 2 (2011.11.26) ###
+  * ALL: Minor translation fixes (RUS, TUR)
+  * ALL: StandbyImage: Fix for scaling bug in Sony code
+  * 300/505/600: Added $a0 (no wrap space) to fonts (to be added to x50 in 2.1.x)
+
+### 2.0.15 release candidate (2011.11.21) ###
+  * ALL: Fixed #171 "The "Copy to IM..." menu items are not present in Card via Mount, if card scanning is not disabled"
+  * ALL: Fixed bug that prevented SD/MS card scan mode from being changed on the fly
+  * ALL: Fixed #214 MSG\_COPYING\_BOOK not translated
+  * ALL: EPUB Css styles are now sorted
+  * ALL: Fixes #215 fb2epub converter doesn't work with cards with disabled scanning
+  * 350/650: Improved Dutch translation (drMerry)
+  * 350/650: Fixed "Continue searching from the begining doesn't work" (Sony bug)
+  * 350/650: Added 1-Column Split (quisvir)
+  * x50: "Cycle booklist" action now also cycles through collections (quisvir)
+  * x50: Added option to treat periodicals as books (quisvir)
+  * x50: Fixed #211  that caused SD/MS card scan options to be ignored on the first boot
+  * 600/x50: Added Page Turn by Single Tap (quisvir)
+  * 600/x50: Close reading popup menu (dict etc) and cancel selection by tapping page (quisvir)
+  * 600/x50: Fixed #207 Collection sorting broken for Cyrillic
+  * 600: Fixed #197 "SD/MS card via mount" doesn't handle non-latin characters
+  * 600: Added keyCodes and Hold keyCodes to key bindings
+  * 600: Fonts updated to the latest version
+  * 600: Added Turkish translation
+  * 600: Changed "holding option button" default action to do "go to parent view"
+  * 600: Shifted games to the bottom of "More" list
+
+### 2.0.14 beta (2011.09.22) ###
+  * x50: Fixed #128 books/collections sorting
+  * x50: Fixed "Coming back to Home from an other menu takes long"
+  * 300/500: Fixed CoverPage as StandbyImage, fixed problem with next page after sleepmode
+  * ALL: BrowseFolder patched with Shura1oplots FileSize in Comment & added FileType
+  * ALL: Fixed russian localisation of "No Book, 1 Book, x Books"
+
+### 2.0.13 beta (2011.09.14) ###
+  * 505: Fixed #126 "images/audio lists are empty"
+  * 505: Fixed #139 "Menu customizer values are not translated"
+  * 505: Fixed #150 "Some options in the setup menu are not translated" needs reflash! not working with beta-pack on SD-Card
+  * 505: Added #39 "Hold joypad arrows events"
+  * x50: Fixed #120 "No keyboard in SP-EN dictionary"
+  * x50: Enabled "half-page-mask" in landscape mode (like PRS-505), added option to set PDF-border-color to white
+  * x50: Added option to preset custom Contrast and Brightness values (quisvir)
+  * x50: Added option to toggle NEW-flag manually, hide standard collections and show reading-progress in home menu and thumbnail views (quisvir)
+  * x50: Added Home Menu Booklist customization (quisvir)
+  * 600/x50: Games moved into Games node
+  * 600/x50: Added various Touch-Screen related options (disable dictionary and page-turn-gestures)
+  * 600/x50: Enabled panning while ZoomLocked (quisvir)
+  * ALL: Fonts: Added Korean alphabet (3131-314E unicode range), updated Czech d t l L letters, added up/down arrows
+  * ALL: Added #70 "Make node containers accessible via menu customizer"
+  * ALL: Added #24 "Displaying first page of the book on standby"
+  * ALL: Screenshot: captured image is now  visible to the user, not only to the system :)
+  * ALL: BrowseFolders:  added optional ".." item (by Shura1oplot)
+  * ALL: Action are now grouped and have icons (by Shura1oplot)
+  * ALL: New icons for utils and games (by surquizu, Shura1oplot, ?)
+  * ALL: Updated existing games (Chess now comes with puzzles)
+  * ALL: Added MineSweeper (by Mark Nord), Draughts, XO-Cubed and Solitaire (by Ben Chenoweth)
+  * ALL: Added Calendar app (by Ben Chenoweth)
+  * All: Added various "Standby" options (display book cover, last screen) (by Mark Nord)
+
+### 2.0.12 beta (2011.05.26) ###
+  * 505: Fixed German translation
+  * ALL: Fixed Courier font name
+  * ALL: ~~Sudoku can be exited by pressing home button~~ (not in 950, maybe other models)
+  * 350/650: Fixed custom CSS path
+
+### 2.0.11 beta ###
+  * 300: Fixed broken XML in Spanish translation
+  * 300: Added Ukrainian localization by Bookoman
+  * 300/505: Fixed "actions do not work"
+  * 300/505: Added French localization by sengian (installer)
+  * 300/505: Fixed bug related to "Skip book menu" option
+  * 505: Restored localizations
+  * 505: Restored 1.1.3 menu layout with "Multimedia"
+  * 600: Added Portuguese localization by OTNeto
+  * 600: Added Czech localization by milanv
+  * 600/x50: Fixed keyboard: "aaaa" is shown instead of ascented (popup) letters
+  * 600/x50: TextScale addon was included
+  * x50: Reduced statusbar index / clock font size, moved "playing" indicator to the left
+  * x50: Fixed "Periodicals"
+  * x50: Fixed sorting in "books" for non latin alphabets
+  * 950: Added GMT+10 timezone
+  * ALL: Screenshot: captured image is now immediatelly visible to the system
+  * ALL: Folders: Added option to disable scanning without loading cache (as it was in 1.1.3)
+  * ALL: Folders: Added "via mount" card access (uses Linux "mount" command instead of mtools like buggy utility)
+  * ALL: Added "LRF Text Scale" addon that allows to customize zoom levels
+
+### 2.0.10 alpha ###
+  * x50: Fixed doRotate action
+  * x50: Fixed #68 x50: Deleting books opened via Book History is bugged
+  * x50: Fixed #66 x50: Collection editing broken, if collection node is not in the 4th slot
+  * x50: Periodicals node no longer "unmovable", replaced with "Browse Folders" by default
+  * x50: Added Belorussian / Ukranian chars (as popups) to keyboard
+  * x50: Added rotate by 0 / 90 / 180 / 270 / clock wise / counter clock wize actions
+  * 600: Added rotate by 90 action
+  * 600: Added Belorussian / Ukranian chars (as popups) to keyboard
+  * 600: Added #47&48 Spanish (by ?) & Catalan (by Alex Castrillo) localizations
+  * 300/505: Added Dictionary (by Clemenseken, lysak, m-land, Mark Nord)
+  * 300: Added #57 Spanish localization (by Carlos)
+  * 300: Fixed #63 author/title sort in 2.0.5alpha not working (patch by vento...@airpost.net)
+  * ALL: Added
+    * Calculator by Mark Nord
+    * Chess by Ben Chenoweth / Stefano Gioffre
+    * Five in a Row by Ben Chenoweth
+    * Five Balls by Clemenseken
+    * Free Cell by Ben Chenoweth
+    * Mahjong by Clemenseken
+    * Sudoku by Obelix
+  * ALL: Integrated fb2toepub converter (by Alexey Bobkov)
+  * ALL: Added sample folders.cfg / EPUB css file that references LRF fonts
+  * 300/505: PRPInstaller folder is deleted automatically after reboot (no need to reboot multiple times to delete it)
+  * 350/650/950: Created "all in one" installer (Windows only)
+
+### 2.0.9 alpha (bugfixes/enhancements for x50) ###
+  * x50: Fixed "Holding option /zoom buttons should call "Go Back in Menus" and "Search" respectively"
+  * 350/650: Fixed "Text Memo open => press root => reboot"
+  * x50: Fixed ""more" node doesn't have parent if not visible"
+  * ALL: Fixed "BrowseFolders view not refreshing on settings change, if there is a book open via BrowseFolders"
+  * x50: "Fixed Page index in book is not updated when book is opened"
+  * ALL: Implemented "goto TOC, doOption, doSearch, doRotate, doMenu, doSize, doRoot actions"
+  * x50: Implemented "Russian phonetic keyboard (original keyboard xml by boroda)"
+  * x50: Implemented "Latin-English and Latin-Georgian scrollbars"
+
+### 2.0.8 alpha (ported to 650/350) ###
+  * ALL: Added Core.config.userCSSFile support (instead of hardcoded style.css)
+  * 650/350: Ported to 650 (tested) and 350 (should work :))
+
+### 2.0.7 alpha ###
+  * Implemented #? possibility to download files using web browser
+  * ALL: Implemented # sort by filename, showing filename as comment
+
+### 2.0.6 alpha (ported to 950) ###
+  * ALL: "Fixed #34  MenuCustomizer should put unassigned nodes into default one"
+  * ALL: Implemented #55 "'Jump to Folders' action"
+  * ALL: Fixed #64 "Wrong german translation file"
+  * 300: Fixed "next/prev" page actions consuming "goto page" key events
+  * 600,x50: Added "books" scrollbar customization feature
+
+### 2.0.5 alpha ###
+  * 600: BrowseFolders will apear in "more", if not shown on the main page.
+  * 300: Fixed sort by title (Russian locale)
+
+### 2.0.4 alpha ###
+  * ALL: Updated "about prs+"
+  * ALL: Added Russian translation fixes by happyhgy
+  * ALL: implemented #16 "88.1% (add decimal) in statusbar"
+  * ALL: Fixed #36 (wrong Courier font name)
+  * ALL: Fixed #17 "clock is not updated when going from standby"
+
+  * 600: Temporary fix for #42
+  * 600: Added Georgian keyboard (ergonomic)
+  * 600: Fixed #28 "Stand-by image should be independent of screen orientation" (added landscape subfolder support, as there is no way to rotate the image"
+  * 600: Fixed #41 "PRS+ Firmware version number missing on About page"
+  * 600: Fixed #14 " by author/title sorting doesn't work for non latin chars"
+  * 600: Implemented #26 Chinese localization
+  * 600: Implemented #29 Italian localizaiton
+  * 600: Fixed #23 (Calc not working)
+  * 600: Added Georgian translation (by rawerfas)
+  * 600: Implemented: #31 "Use Volume buttons to move through history"
+  * 600: Fixed #37 "prsp.sh in IM is not called"
+
+  * 300: Fixed DicitonaryCL
+  * 300: Fixed #14 " **by author/title sorting doesn't work for non latin chars"
+  * 300: Added Georgian translation (by rawerfas)
+  * 300: Fixed #13 "back/fordward history actions do not work"
+  * 300: Implemented #20 "bind default "hold numeric button" actions"
+  * 300: First digit is ignored, if it is zero, when opening "goto" dialog
+  * 300: Fixed "next/prev" page actions consuming "goto page" key events**
+
+
+### 2.0.3 preview ###
+  * 600: added standby "wallpaper" feature (randomly showing /database/system/PRSPlus/wallpaper on standby)
+  * 600: added option to open books directly from MS/SD card, with disabled scanning
+
+### 2.0.2 preview ###
+  * 300: Added "hold" events (researched by Mark Nord, implemented by kravitz)
+  * 300: Fixed BH bug (list of books wasn't correctly updated)
+  * 300: #Added libfskload
+
+### 2.0.1 preview ###
+  * 300: Added Italian localization
+  * 300: Improved installer to support common 18060 firmware
+
+### 2.0.0 preview ###
+  * Big part of PRS+ code rewritten from scratch to simplify porting to new devices
+  * Current version only supports 300
+
+### 1.1.3 ###
+  * Minor bugfixes (not worth updating from 1.1.2rc unless you delete books from collections all day long).
+### 1.1.2 release candidate ###
+  * Bugfixes
+### 1.1.1 beta ###
+  * Added Simplified Chinese translation by thawk
+  * Amended most translations.
+  * Changed BookHistory to immediately open books instead of showing book menu. Renamed corresponding action from ContinueReading to BookHistory (<font color='red'>as a result, old key binding to ContinueReading won't work until reassigned</font>)
+  * Fixed all known bugs (Dictionary path, EPUB zoom, PageIndex's ppm/time left)
+
+### 1.1.0 beta ###
+  * Localization
+    * Catalan by surquizu
+    * Czech by Hobogen
+    * Deutsch by Duglum & klawong & Mark Nord
+    * English
+    * French by Duglum & VICTORSJG
+    * бѓҐбѓђбѓ бѓ—бѓЈбѓљбѓ by kartu
+    * Р СѓСЃСЃРєРёР№ by SLL
+    * Spanish by VICTORSJG & surquizu
+  * page per minute / remaining time settings for PageIndex
+  * dictionary by Clemenseken & Lisac (to use it, put your dictionary files int /database/system/PRSPlus/dictionary. Dictionary files MUST have "dic" extension)
+  * Book History by kravitz
+  * option to set default zoom size, limit available zoom steps by kravitz
+  * Main menu customization by kravitz
+  * Introduced "safe mode", if reader is connected to USB during startup, PRS+ does not load.
+  * PRS+ settings moved to /opt0, PRS+ addons and core are now built into firmware
+
+### 1.0.2 ###
+#### Script ####
+  * Added EpubUserStyle addon that allows to switch between files with .css extension located in /database/system/PRSPlus/epub folder
+  * Added TextEncoding addon, that allows to switch between Latin1 / win1521 encodings in text/rtf files.
+  * Added mount/umount feature to BrowseFolders (experimental). SD cards with folder structure of any complexity should now be accessible. Mounting and unmounting takes roughtly half a second.
+  * Removed obsolete prsp.sh samples
+#### Firmware ####
+  * Support for switching between win1251/Latin1 txt/rtf file encodings
+  * Removed prsp.sh call from SD card, added . call to /database/system/PRSPlus/prsp.sh (located in Internal Memory)
+  * Added porkupan's (aka boroda) "is usb connected"check, if reader is connected via USB during startup, neither prsp.sh is called, nor LD\_PRELOAD is set.
+
+### 1.0.1 ###
+#### Script ####
+  * Added chinese and Russian shell script samples
+  * Added VICTORSJG's "menu index"
+  * Fixed missing string problem for next/previous song actions.
+  * Fixed NaN problem in epubs page index
+#### Firmware ####
+  * Fixed call to prps.sh
+
+### 1.0.0 ###
+#### Script ####
+  * Added settings to disable usage of "titleSorter" field. (useful in case someone has half-balked LRFs)
+  * Added thawk's titleSorter support (titleSorter is an invisible field in LRF files that is used for sorting)
+  * Added next/previous song actions by KrzyInuYasha
+  * Added PRS+ version info to ABOUT
+  * Fixed problem with screenshot confirmation message (it wasn't disappearing in some cases)
+  * Fixed problem with "doCenter" like keys, caused by multiple keys being bound to a single function.
+  * Fixed epub page number bug
+
+#### Firmware ####
+  * Added win1251 to UTF-8 (cyrillic only) so file) (for "export LD\_PRELOAD=/opt/sony/ebook/application/Latin1toUTF8.so" hack)
+  * Added call to /Data/database/system/PRSPlus/prsp.sh file to startup shell script.
+  * Added igorsk's libfskLoad.so to /opt/sony/ebook/application folder, with corresponding prspVm.xml file (used by dictionary and similiar apps)
+
+### 1.0.0 RC2 ###
+#### Script ####
+  * Fixed problem with "doCenter" like keys, caused by multiple keys being bound to a single function.
+  * Fixed problem with screenshot confirmation message (it wasn't disappearing in case image was saved to internal memory)
