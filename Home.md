@@ -5,10 +5,11 @@ There might be some broken/outdated links and infos.
 
 Installers for PRS 300,...,600 can be downloaded as zip and will soon be available
 
+------
 <a href='http://code.google.com/p/prs-plus/wiki/Donations'>
 <img src='http://img843.imageshack.us/img843/5311/donate297x300.png' align='right'></img>
 </a>
-
+## PAUSED Project
 <b>Planned date for the next release: on hold atm</b>
 
  (don't forget to +1 if you like this project! :))
