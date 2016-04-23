@@ -1,4 +1,4 @@
-The original home of the prs-plus project (code.google.com) is in archive mode.
+The original [https://code.google.com/archive/p/prs-plus/](prs-plus project page) on code.google.com is in archive mode.
 
 Here you can find the wiki help, files and sources.
 There might be some broken/outdated links and infos.
