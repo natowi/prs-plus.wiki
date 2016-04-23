@@ -1,4 +1,4 @@
-<font color='blue'>Link to the old feature request forum <a href='http://groups.google.com/group/prsp-support/browse_thread/thread/33c12847a019b2bc'>Official FEATURE REQUESTS thread</a></font>
+<font color='blue'>Link to the old feature request forum <a href='http://groups.google.com/group/prsp-support/browse_thread/thread/33c12847a019b2bc'>FEATURE REQUESTS thread</a></font>
 
 
 
