@@ -10,7 +10,7 @@ https://github.com/kurnevsky/prs-plus
 Here you can find the wiki help, files and sources.
 There might be some broken/outdated links and infos.
 
-Installers for PRS 300,...,600 can be downloaded as zip and will soon be available as individual files
+Installers for PRS+ can be downloaded as zip from /prs-plus/downloads
 
 ------
 <a href='http://code.google.com/p/prs-plus/wiki/Donations'>
@@ -19,10 +19,8 @@ Installers for PRS 300,...,600 can be downloaded as zip and will soon be availab
 ## PAUSED Project
 <b>Planned date for the next release: on hold atm</b>
 
- (don't forget to +1 if you like this project! :))
 
 <br>
-<p>Want to get notified about updates? Star this project (see star symbol on the left)</p>
 
 Please use "Issues" <font color='red'>only for reporting bugs</font>, post feature request in <a href='http://groups.google.com/group/prsp-support/browse_thread/thread/33c12847a019b2bc'>Official FEATURE REQUESTS thread</a>.<br>
 <br>
