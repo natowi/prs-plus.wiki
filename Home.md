@@ -13,16 +13,11 @@ There might be some broken/outdated links and infos.
 Installers for PRS+ can be downloaded as zip from /prs-plus/downloads
 
 ------
-<a href='http://code.google.com/p/prs-plus/wiki/Donations'>
-<img src='http://img843.imageshack.us/img843/5311/donate297x300.png' align='right'></img>
-</a>
+
 ## PAUSED Project
 <b>Planned date for the next release: on hold atm</b>
 
 
-<br>
-
-Please use "Issues" <font color='red'>only for reporting bugs</font>, post feature request in <a href='http://groups.google.com/group/prsp-support/browse_thread/thread/33c12847a019b2bc'>Official FEATURE REQUESTS thread</a>.<br>
 <br>
 <h2>Regarding custom dictionary support</h2>
 2012-12-16 <b>First alpha version of PRS+ dictionary is out (2.1.02a) for 650 & 350</b>.<br>
