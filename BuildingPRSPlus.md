@@ -4,7 +4,7 @@
   1. install [mercurial](http://mercurial.selenic.com/)
   1. checkout default repository: `hg clone https://prs-plus.googlecode.com/hg/ .` if you want the latest version or (recommended way ;)) `hg clone -r <revision> https://prs-plus.googlecode.com/hg/ .`
   1. change any files you want
-  1. rename  prsp.properties.sample to  prsp.properties and edit it's content. You have to choose eBook model and give a name to your release.
+  1. rename  _prsp.properties.sample_ to  _prsp.properties_ and edit it's content. You have to _choose eBook model_ and _give a name to your release_.
   1. start ant in "build" subfolder. Installer will be created in build/dist.
 
 # Instructions for versions earlier than 2.0.0 #
